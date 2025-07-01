@@ -1,6 +1,8 @@
 ## **Arzopa Photo Frame Dashboard**
 This inexpensive android based photo frame makes a simple Home Assistant dashboard with a high Wife Acceptance Factor given it's polished look and feel of a traditional photo frame.
 
+**This process may not work on newer devices, some users are getting prompted for a code to enable ADB/Debug mode**
+
 **This process does make changes to the installed operating system, do this at your own risk, it worked for me, doesn't mean it will work for you. Part of the steps involved has risk of bricking your device, proceed with caution and at your own risk!**
 
 ![Dashboard](img/arzopa.png)
